@@ -24,7 +24,7 @@
   - Simple Storage
   - Redis Storage
 - [Configuration](CONFIGURATION.md)
-- [Logic Nodes](LOGIC_NODES.md)
+- [Logic Blocks](LOGIC_BLOCKS.md)
 
 ## Driver Directory
 
