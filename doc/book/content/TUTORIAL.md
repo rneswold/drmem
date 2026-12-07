@@ -40,22 +40,14 @@ The features you pick when building determine what the executable can do:
 
 Seven small, useful drivers (`timer`, `memory`, `latch`, `counter`, `cycle`, `map`, and `integrate`) are *always* built in. We'll use them in these tutorials.
 
-For the tutorials, we'll use `simple-backend`, `graphql`, and `graphiql`. The `graphiql` feature gives you a GraphQL client without having to download one.
-
-### Building from `cargo`
-
-You should be able to build and install the executable directly from `cargo`. To do this, you need to install Rust. Once it is installed, build and install the executable:
-
-```shell
-$ cargo install drmemd --features simple-backend,graphql,graphiql
-```
+For the tutorials, we'll use `simple-backend`, `graphql`, and `graphiql`. The `graphiql` feature gives you a GraphQL client without having to download one. (The [Installing](INSTALLING.md) chapter describes all the build options in detail.)
 
 ### Building from source
 
-Download and build the executable:
+The tutorials describe the current source, so build from a clone of the repository rather than from the (older) release on crates.io. You need [Rust](https://rustup.rs) installed. Then download and build the executable:
 
 ```shell
-$ git clone git@github.com:DrMemCS/drmem.git
+$ git clone https://github.com/DrMemCS/drmem.git
 $ cd drmem
 $ cargo build --features simple-backend,graphql,graphiql
 ```
@@ -98,7 +90,7 @@ Each driver has a **cfg** parameter which contains configuration information spe
 
 ## Run `drmemd`
 
-Run the `drmemd` executable from the directory that holds `drmem.toml`. By default it only logs warnings and errors so it'll appear to do nothing. (You may see two warnings, "no remaining clients ... terminating". They're harmless; they say that no logic block needs the time-of-day or solar services so those tasks shut down.) Use `-v` to have it log what it's doing:
+Run the `drmemd` executable from the directory that holds `drmem.toml`. (If you didn't install it, give the path to the built executable, e.g. `../drmem/target/debug/drmemd -v`.) By default it only logs warnings and errors so it'll appear to do nothing. (You may see two warnings, "no remaining clients ... terminating". They're harmless; they say that no logic block needs the time-of-day or solar services so those tasks shut down.) Use `-v` to have it log what it's doing:
 
 ```shell
 $ drmemd -v
