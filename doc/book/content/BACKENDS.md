@@ -22,7 +22,7 @@ The simple backend has these features:
 
 ## Redis
 
-If you want to preserve a histiry of device values, DrMem supports
+If you want to preserve a history of device values, DrMem supports
 writing the values to a Redis server.
 
 The Redis backend has these features:
